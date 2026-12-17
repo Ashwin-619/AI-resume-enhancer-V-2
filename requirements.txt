@@ -1,0 +1,9 @@
+langgraph
+langgraph-checkpoint-sqlite
+langchain-google-genai
+langchain-mcp-adapters
+mcp
+pydantic
+pypdf
+reportlab
+python-dotenv
