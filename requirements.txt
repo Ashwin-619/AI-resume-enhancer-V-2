@@ -7,3 +7,8 @@ pydantic
 pypdf
 reportlab
 python-dotenv
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+httpx
